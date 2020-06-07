@@ -24,11 +24,10 @@ PM> Install-Package Cassandra.Fluent.Migrator
 
 ### Documentations
 
-* [Wikipage:]() Full documentation for the library.
 * [Cassandra Migrator:]() The core class of the library.
 * [Cassandra Fluent Migrator:]() The migration helper class.
 * [Migrator interface:]() The base properties and method that the migrations should implement.
-* [Example:]() An example on how to use the library.
+* [Example:]() An example of how to use the library.
 
 ### Basic Usage
 
