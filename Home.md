@@ -1,6 +1,6 @@
 # Cassandra Fluent Migrator
 
-![Cassandra Fluent library](https://github.com/Youssef-ben/Cassandra.Fluent.Migrator/workflows/Cassandra%20Fluent%20library/badge.svg?branch=dev)
+![Cassandra Fluent library](https://github.com/Youssef-ben/Cassandra.Fluent.Migrator/workflows/Cassandra%20Fluent%20library/badge.svg?branch=master)
 
 Cassandra Fluent Migrator is a library that offers a set of fluent code and extensions to facilitate the creation and management of the migrations using code instead of CQL commands.
 
@@ -54,7 +54,7 @@ public class InitialMigration : IMigrator
         this.logger.LogDebug($"Creating the Address User-Defined type...");
         await this.cfm.CreateUserDefinedTypeAsync<Address>();
 
-        // Should not be here in real world application.
+        // Should not be here in real-world application.
         // Used only for example purposes.
         this.cfm
             .GetCassandraSession()
@@ -80,7 +80,7 @@ public void ConfigureServices(IServiceCollection services)
 {
     services.AddControllers();
 
-    // Custom method that you can create to initilize the cassandra {ISession}.
+    // Custom method that you can create to initialize the Cassandra {ISession}.
     services.AddCassandraSession(this.Configuration);
 
     // Register the migrations
