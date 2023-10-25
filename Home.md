@@ -7,7 +7,7 @@ Cassandra Fluent Migrator is a library that offers a set of fluent code and exte
 ## Stack
 
 * [NetCore 3.1 LTS](https://dotnet.microsoft.com/download/dotnet-core/3.1)
-* [Cassandra CSharp driver - v3.15](https://docs.datastax.com/en/developer/csharp-driver/3.15/): A modern, feature-rich and highly tunable C# client library for Apache Cassandra using Cassandra’s binary protocol and Cassandra Query Language v3.
+* [Cassandra CSharp driver - v3.x.x](https://docs.datastax.com/en/developer/csharp-driver/3.15/): A modern, feature-rich and highly tunable C# client library for Apache Cassandra using Cassandra’s binary protocol and Cassandra Query Language v3.
 
 ### Installation
 
